@@ -16,6 +16,6 @@
     "mandatory": true,
     "changelog": "Auto-actualización integrada en Zyphor Center.",
     "windows_url": "https://github.com/zyphor-dev/zyphor-releases/releases/download/1.0/ZyphorCenter.exe",
-    "windows_sha256": "5b2881b629b1ca5e2985aa50258fb57dcabbf0b766da6a4e7e67dd58739214f3"
+    "windows_sha256": "0c9e32a95ee321f2e652aab45820f6ea638202e32c815e222f3cb4779f9c4c69"
   }
 }
