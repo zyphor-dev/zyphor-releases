@@ -16,6 +16,6 @@
     "mandatory": true,
     "changelog": "Instalación directa dentro de Zyphor Center sin abrir otra ventana.",
     "windows_url": "https://github.com/zyphor-dev/zyphor-releases/releases/download/1.1/ZyphorCenter.exe",
-    "windows_sha256": "43e7ff61dbfd57f68af72fd7d5686add5f8cb97d939fa74fede0c1c1ab94730b"
+    "windows_sha256": "11bf8f17d2fb06f07bacc183454e7226824a9814b7e2900193f3dfb23cd77ca2"
   }
 }
