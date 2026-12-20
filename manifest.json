@@ -3,14 +3,12 @@
     {
       "id": "aether-music",
       "name": "Aether Music",
-      "version": "1.0.0",
+      "version": "1.0",
       "mandatory": true,
       "tagline": "Reproductor nativo 100% Rust · Sin anuncios · PC y Android",
       "changelog": "Lanzamiento inicial v1.0.0 con motor puro en Rust, actualizador remoto y Zyphor Center.",
-      "windows_setup_url": "https://github.com/zyphor-dev/zyphor-releases/releases/download/v1.0.0/AetherMusic-v1.0.0-Windows-Setup.exe",
-      "windows_setup_sha256": "cb3e90db3a5a6a5474e0b4c886f70cf4889bf40a5e870c30304c9d657ef4b8e4",
-      "windows_portable_url": "https://github.com/zyphor-dev/zyphor-releases/releases/download/v1.0.0/AetherMusic-v1.0.0-Windows-Portable.exe",
-      "android_apk_url": "https://github.com/zyphor-dev/zyphor-releases/releases/download/v1.0.0/AetherMusic-v1.0.0-Android-arm64.apk"
+      "windows_setup_url": "https://github.com/zyphor-dev/zyphor-releases/releases/download/v1.0.0/AetherMusic.exe",
+      "windows_setup_sha256": "cb3e90db3a5a6a5474e0b4c886f70cf4889bf40a5e870c30304c9d657ef4b8e4"
     }
   ]
 }
