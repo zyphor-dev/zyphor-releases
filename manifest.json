@@ -7,15 +7,15 @@
       "mandatory": true,
       "tagline": "Reproductor nativo 100% Rust · Sin anuncios · PC y Android",
       "changelog": "Lanzamiento inicial v1.0.0 con motor puro en Rust, actualizador remoto y Zyphor Center.",
-      "windows_setup_url": "https://github.com/zyphor-dev/zyphor-releases/releases/download/1.0/AetherMusic.exe",
-      "windows_setup_sha256": "40c0a8fffa7f86016f810807e0d59ffd15f8aba18fe8e78874849c742d6e20e5"
+      "windows_setup_url": "https://github.com/zyphor-dev/zyphor-releases/releases/download/1.1/AetherMusic.exe",
+      "windows_setup_sha256": "7049e0af5c72e87db8d616474c7defee3dcfae47a4ab4c7a7d7f1ea201e0ccd3"
     }
   ],
   "center": {
-    "version": "1.0",
+    "version": "1.1",
     "mandatory": true,
-    "changelog": "Auto-actualización integrada en Zyphor Center.",
-    "windows_url": "https://github.com/zyphor-dev/zyphor-releases/releases/download/1.0/ZyphorCenter.exe",
-    "windows_sha256": "21c298aaf53242e352b3193bd4528126920e8de23210d66bce2cb12235e6d4d5"
+    "changelog": "Instalación directa dentro de Zyphor Center sin abrir otra ventana.",
+    "windows_url": "https://github.com/zyphor-dev/zyphor-releases/releases/download/1.1/ZyphorCenter.exe",
+    "windows_sha256": "43e7ff61dbfd57f68af72fd7d5686add5f8cb97d939fa74fede0c1c1ab94730b"
   }
 }
