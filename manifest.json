@@ -4,7 +4,7 @@
       "id": "aether-music",
       "name": "Aether Music",
       "version": "1.0.0",
-      "mandatory": false,
+      "mandatory": true,
       "tagline": "Reproductor nativo 100% Rust · Sin anuncios · PC y Android",
       "changelog": "Lanzamiento inicial v1.0.0 con motor puro en Rust, actualizador remoto y Zyphor Center.",
       "windows_setup_url": "https://github.com/zyphor-dev/zyphor-releases/releases/download/v1.0.0/AetherMusic-v1.0.0-Windows-Setup.exe",
