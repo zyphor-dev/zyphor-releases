@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidad — Zyphor Music</title>
+  <style>
+:root {
+  --bg: #0b0d12;
+  --surface: #13161f;
+  --surface-2: #191d29;
+  --border: rgba(255, 255, 255, 0.08);
+  --text: #f5f6f8;
+  --muted: #9ea5b4;
+  --accent: #6e80ff;
+  --green: #38d98a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 0%, rgba(110,128,255,0.12), transparent 45%), var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  line-height: 1.65;
+}
+.wrap {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 40px 24px 72px;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+}
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6e80ff, #b078ff);
+  box-shadow: 0 0 18px rgba(110,128,255,0.7);
+}
+nav { display: flex; gap: 18px; font-size: 14px; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover, nav a.active { color: var(--text); }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  margin-top: 24px;
+}
+h1 { margin: 0 0 12px; font-size: 32px; letter-spacing: -0.03em; line-height: 1.2; }
+h2 { margin: 28px 0 10px; font-size: 19px; color: var(--text); }
+p, li { color: var(--muted); font-size: 15px; }
+ul { padding-left: 20px; }
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  background: rgba(110, 128, 255, 0.14);
+  border: 1px solid rgba(110, 128, 255, 0.35);
+  border-radius: 99px;
+  padding: 4px 12px;
+  margin-bottom: 14px;
+}
+.actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+.btn {
+  display: inline-block;
+  padding: 11px 20px;
+  border-radius: 99px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+.btn-primary { background: #f5f6f8; color: #0b0d12; }
+.btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+.feat {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+}
+.feat h3 { margin: 0 0 6px; font-size: 15px; color: var(--text); }
+.feat p { margin: 0; font-size: 13.5px; }
+footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+footer a { color: var(--muted); text-decoration: none; }
+footer a:hover { color: var(--text); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./"><span class="dot"></span>Zyphor Music</a>
+      <nav>
+        <a href="./">Inicio</a>
+        <a class="active" href="./privacy.html">Política de Privacidad</a>
+        <a href="./terms.html">Condiciones del Servicio</a>
+      </nav>
+    </header>
+
+    <article class="card">
+      <span class="badge">POLÍTICA DE PRIVACIDAD</span>
+      <h1>Política de Privacidad de Zyphor Music</h1>
+      <p>Última actualización: diciembre de 2026</p>
+
+      <h2>1. Información a la que accedemos</h2>
+      <p>
+        Cuando decides iniciar sesión voluntariamente con tu cuenta de Google dentro de <strong>Zyphor Music</strong>,
+        la aplicación solicita autorización mediante Google OAuth 2.0 (con PKCE) exclusivamente para los siguientes datos:
+      </p>
+      <ul>
+        <li><strong>Perfil básico de Google / YouTube</strong> (<code>userinfo.profile</code>): tu nombre visible y foto de perfil para mostrarlos en la barra superior y tu biblioteca.</li>
+        <li><strong>Datos de YouTube</strong> (<code>https://www.googleapis.com/auth/youtube</code>): tus playlists (públicas o privadas), canciones marcadas con «Me gusta», suscripciones a artistas y la posibilidad de sincronizar tus «Me gusta» o playlists cuando tú realizas esa acción.</li>
+      </ul>
+
+      <h2>2. Cómo usamos y almacenamos tus datos</h2>
+      <p>
+        <strong>Zyphor Music funciona 100% de forma local en tu dispositivo y no opera servidores propios para almacenar datos de usuarios.</strong>
+      </p>
+      <ul>
+        <li>Los tokens de autenticación OAuth se guardan únicamente de forma local en tu equipo (en la carpeta privada de la aplicación) para recordar tu sesión al volver a abrir Zyphor Music.</li>
+        <li>Las consultas a la API de YouTube se realizan directamente desde tu dispositivo hacia los servidores oficiales de Google mediante HTTPS.</li>
+        <li>No vendemos, alquilamos, transferimos ni compartimos tu información con terceros, anunciantes ni modelos de inteligencia artificial.</li>
+      </ul>
+
+      <h2>3. Revocación de acceso y eliminación de datos</h2>
+      <p>
+        Puedes cerrar sesión en cualquier momento desde el menú de perfil dentro de Zyphor Music. Al hacerlo, la aplicación
+        revoca el token ante Google y elimina inmediatamente el archivo local de sesión de tu dispositivo. También puedes
+        revocar el acceso en cualquier momento desde la página de seguridad de tu cuenta de Google en
+        <a style="color:#6e80ff" href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.
+      </p>
+
+      <h2>4. Uso de Google API Services (Google API Services User Data Policy)</h2>
+      <p>
+        El uso y la transferencia por parte de Zyphor Music de la información recibida de las API de Google cumplen
+        estrictamente con la <a style="color:#6e80ff" href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos de Usuario de los Servicios de API de Google</a>,
+        incluidos los requisitos de Uso Limitado (<em>Limited Use requirements</em>).
+      </p>
+      <p>
+        Esta aplicación utiliza YouTube API Services. Al usarla, también aplican las
+        <a style="color:#6e80ff" href="https://policies.google.com/privacy">Políticas de Privacidad de Google</a>.
+      </p>
+
+      <h2>5. Contacto</h2>
+      <p>
+        Si tienes dudas sobre privacidad o seguridad, puedes escribirnos a través del repositorio oficial en
+        <a style="color:#6e80ff" href="https://github.com/zyphor-dev/zyphor-releases">github.com/zyphor-dev/zyphor-releases</a>.
+      </p>
+    </article>
+
+    <footer>
+      <span>&copy; 2026 Zyphor Dev · Zyphor Music</span>
+      <div>
+        <a href="./">Inicio</a> &nbsp;&middot;&nbsp;
+        <a href="./terms.html">Condiciones del Servicio</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
